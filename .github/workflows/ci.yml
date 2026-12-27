@@ -10,7 +10,7 @@ env:
   CARGO_TERM_COLOR: always
   RUSTUP_DIST_SERVER: https://static.rust-lang.org
   RUSTUP_UPDATE_ROOT: https://static.rust-lang.org/rustup
-
+  RUSTUP_PERMIT_COPY_RENAME: "1"
 jobs:
   test-ch1:
     name: Test Chapter 1
